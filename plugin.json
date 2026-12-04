@@ -1,0 +1,10 @@
+{
+  "name": "local-agent-mailbox",
+  "version": "0.1.0",
+  "description": "Human-approved local task collaboration between Codex and Antigravity.",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true
+    }
+  }
+}
