@@ -1,0 +1,11 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "local-agent-mailbox",
+  "displayName": "Local Agent Mailbox",
+  "version": "0.1.0",
+  "description": "Human-approved local project task handoffs between Codex and Antigravity.",
+  "suggestedPrompts": [
+    "Propose a scoped project task to the other agent",
+    "Check approved incoming tasks"
+  ]
+}
