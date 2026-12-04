@@ -1,0 +1,6 @@
+{
+  "name": "local-agent-mailbox",
+  "version": "0.1.0",
+  "description": "Human-approved local project task handoffs between Codex and Antigravity.",
+  "skills": "./skills/"
+}
